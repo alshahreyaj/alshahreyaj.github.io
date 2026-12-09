@@ -489,6 +489,7 @@ body.modern-portfolio .education-institution>div:last-child { min-width:0 }
 body.modern-portfolio .education-institution h3 { margin:0; color:var(--text); font-size:14px; font-weight:600; line-height:1.4 }
 body.modern-portfolio .education-institution h3 a span { color:var(--accent); font-size:10px }
 body.modern-portfolio .education-institution p { margin:4px 0 0; color:var(--muted); font-size:10px }
+body.modern-portfolio .education-tu9-link { color:var(--accent); white-space:nowrap }
 body.modern-portfolio .education-card-divider { height:1px; margin:17px 0 13px; background:var(--line) }
 body.modern-portfolio .education-degree { margin:0; color:#e0e1df; font-size:12px; font-weight:600 }
 body.modern-portfolio .education-note { margin:5px 0 0; color:var(--muted); font-size:10px }
